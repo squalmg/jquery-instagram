@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "project": "clan-static",
+  "defaultBranch": "clan-deploy-v25-static",
+  "dockerfile": "Dockerfile",
+  "context": ".",
+  "containerPort": 80,
+  "healthPath": "/healthz",
+  "environments": ["staging", "production"],
+  "notes": "Second-stack validation workload for Clan Deploy 2.5 Stable."
+}
